@@ -27,7 +27,7 @@ The game shows ads and uses third-party services that may collect information us
 
 * [AdMob](https://support.google.com/admob/answer/6128543) — ads. The game shows rewarded ads only when you choose to watch one (for example "Watch ad to continue"), and occasionally a full-screen ad between runs. Where required (for example in the EEA and UK, and some US states) you are asked for consent through Google's consent message, and you can change your choice later in Options ("Privacy & ads").
 * [Google Play Age Signals](https://developer.android.com/google/play/age-signals) — in regions where the law requires app stores to share a user's age range (for example Texas, and California and Brazil from January 2027), the game asks Google Play for your age range when it starts. If you are under 18, the game asks AdMob to treat its ad requests as directed to children and to show only ads suitable for all ages. The game does not ask in other regions, and it does not store your age range or send it anywhere else.
-* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics) — anonymous gameplay events such as "a run started", "a run ended at stage 5", "an upgrade was bought" or "a rewarded ad was watched". They are used to balance the game. They do not include your name, contacts or location.
+* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics) — anonymous gameplay events such as "a run started", "a run ended at stage 5", "an upgrade was bought" or "a rewarded ad was watched". They are used to balance the game. They do not include your name, contacts or location. From version 1.0.2 it is off in regions where consent is required (for example the EEA and UK).
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy/) — crash reports.
 
 **Log Data**
@@ -49,7 +49,7 @@ Google may process this data in any country where it or its agents have faciliti
 Vader87 is the controller of the data described in this policy. The legal bases are:
 
 * Ads: your consent, which you give or refuse in Google's consent message. You can withdraw it at any time in Options ("Privacy & ads"). This does not affect what happened before you withdrew it.
-* Usage statistics: my legitimate interest in understanding how the game is used and improving it.
+* Usage statistics: not collected in regions where consent is required (from version 1.0.2). Please update the game if you use an older version.
 * Crash reports: my legitimate interest in finding and fixing errors.
 * Age signals: my legal obligations, only in the regions described above.
 
@@ -73,7 +73,7 @@ Signal Sync: Swipe Defense is not directed at children under 13. I do not knowin
 
 I may update this Privacy Policy from time to time. I will post any changes on this page.
 
-This policy is effective as of 2026-12-28.
+This policy is effective as of 2026-12-29.
 
 **Contact Us**
 

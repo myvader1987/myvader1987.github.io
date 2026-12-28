@@ -37,7 +37,7 @@ The app shows ads and uses third-party services that may collect information use
 
 * [AdMob](https://support.google.com/admob/answer/6128543) — ads. A banner appears at the bottom of the app's main screens. Native ads (marked as ads) appear inside the Look back and Export screens. A full-screen ad may appear after you save a new or edited question, or after you return from sharing your entries (not after your first share, and at most once a day). Full-screen ads are at least 5 minutes apart and never shown on the day you install the app. An app open ad may appear when you open or return to the app, at most once every 4 hours and not on the day you install the app. Where required (for example in the EEA and UK, and some US states) you are asked for consent through Google's consent message, and you can change your choice later in Settings.
 * [Google Play Age Signals](https://developer.android.com/google/play/age-signals) — in regions where the law requires app stores to share a user's age range (for example Texas, and California and Brazil from January 2027), the app asks Google Play for your age range when it starts. If you are under 18, the app asks AdMob to treat its ad requests as directed to children and to show only ads suitable for all ages. The app does not ask in other regions, and it does not store your age range or send it anywhere else.
-* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics) — usage events such as which screen is open, "first setup was finished" (how many questions were picked and whether the reminder is on), "an answer was saved" (whether it was for today, a new answer, or used voice input), "a question was added or edited", "a day's questions were finished" (how many were asked and answered), "notification permission was granted or not", "the reminder notification was opened" and "entries were exported" (which date range and how many answers). They never include the text of your questions or answers, your name, contacts or location.
+* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics) — usage events such as which screen is open, "first setup was finished" (how many questions were picked and whether the reminder is on), "an answer was saved" (whether it was for today, a new answer, or used voice input), "a question was added or edited", "a day's questions were finished" (how many were asked and answered), "notification permission was granted or not", "the reminder notification was opened" and "entries were exported" (which date range and how many answers). They never include the text of your questions or answers, your name, contacts or location. From version 1.0.3 it is off in regions where consent is required (for example the EEA and UK).
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy) — crash reports (device model, OS version, the state of the app when it crashed) so that I can fix bugs. They do not include your entries.
 * Google Play in-app review and in-app updates — Google Play may show a rating prompt or download a new version of the app. These are handled by Google Play.
 
@@ -57,7 +57,7 @@ Google may process this data in any country where it or its agents have faciliti
 Vader87 is the controller of the data described in this policy. The legal bases are:
 
 * Ads: your consent, which you give or refuse in Google's consent message. You can withdraw it at any time in Settings. This does not affect what happened before you withdrew it.
-* Usage statistics: my legitimate interest in understanding how the app is used and improving it.
+* Usage statistics: not collected in regions where consent is required (from version 1.0.3). Please update the app if you use an older version.
 * Crash reports: my legitimate interest in finding and fixing errors.
 * Remote settings: my legitimate interest in running the app properly.
 * Age signals: my legal obligations, only in the regions described above.
@@ -82,7 +82,7 @@ Uninstalling the app, or clearing its storage in Android settings, removes all o
 
 I may update this Privacy Policy from time to time. I will post any changes on this page.
 
-This policy is effective as of 2026-12-28.
+This policy is effective as of 2026-12-29.
 
 **Contact Us**
 

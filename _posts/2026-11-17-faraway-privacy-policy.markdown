@@ -34,7 +34,7 @@ The app shows ads and uses third-party services that may collect information use
 
 * [AdMob](https://support.google.com/admob/answer/6128543) — ads. Where required (for example in the EEA and UK, and some US states) you are asked for consent through Google's consent message, and you can change your choice later in Settings ("Privacy choices").
 * [Google Play Age Signals](https://developer.android.com/google/play/age-signals) — in regions where the law requires app stores to share a user's age range (for example Texas, and California and Brazil from January 2027), the app asks Google Play for your age range when it starts. If you are under 18, the app asks AdMob to treat its ad requests as directed to children and to show only ads suitable for all ages. The app does not ask in other regions, and it does not store your age range or send it anywhere else.
-* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics) — anonymous usage events such as "a place was added" or "a sign was unlocked". The app never sends your location, your places' coordinates or their names to analytics.
+* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics) — anonymous usage events such as "a place was added" or "a sign was unlocked". The app never sends your location, your places' coordinates or their names to analytics. From version 1.0.3 it is off in regions where consent is required (for example the EEA and UK).
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy/) — crash reports.
 
 **Log Data**
@@ -58,7 +58,7 @@ Google may process this data in any country where it or its agents have faciliti
 Vader87 is the controller of the data described in this policy. The legal bases are:
 
 * Ads: your consent, which you give or refuse in Google's consent message. You can withdraw it at any time in Settings ("Privacy choices"). This does not affect what happened before you withdrew it.
-* Usage statistics: my legitimate interest in understanding how the app is used and improving it.
+* Usage statistics: not collected in regions where consent is required (from version 1.0.3). Please update the app if you use an older version.
 * Crash reports: my legitimate interest in finding and fixing errors.
 * Remote settings: my legitimate interest in running the app properly.
 * Age signals: my legal obligations, only in the regions described above.
@@ -84,7 +84,7 @@ Deleting a place in the app removes it from your device. Uninstalling the app re
 
 I may update this Privacy Policy from time to time. I will post any changes on this page.
 
-This policy is effective as of 2026-12-28.
+This policy is effective as of 2026-12-29.
 
 **Contact Us**
 

@@ -27,7 +27,7 @@ The app shows ads and uses third-party services that may collect information use
 
 * [AdMob](https://support.google.com/admob/answer/6128543) — ads. The app shows a banner ad at the bottom of the screen. Where required (for example in the EEA and UK, and some US states) you are asked for consent through Google's consent message, and you can change your choice later in Settings ("Ad privacy settings" / "광고 개인정보 설정").
 * [Google Play Age Signals](https://developer.android.com/google/play/age-signals) — in regions where the law requires app stores to share a user's age range (for example Texas, and California and Brazil from January 2027), the app asks Google Play for your age range when it starts. If you are under 18, the app asks AdMob to treat its ad requests as directed to children and to show only ads suitable for all ages. The app does not ask in other regions, and it does not store your age range or send it anywhere else.
-* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics) — anonymous usage events such as "the app was opened". They do not include your name, contacts or location.
+* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics) — anonymous usage events such as "the app was opened". They do not include your name, contacts or location. From version 1.0.16 it is off in regions where consent is required (for example the EEA and UK).
 
 **How long data is kept**
 
@@ -43,7 +43,7 @@ Google may process this data in any country where it or its agents have faciliti
 Vader87 is the controller of the data described in this policy. The legal bases are:
 
 * Ads: your consent, which you give or refuse in Google's consent message. You can withdraw it at any time in Settings ("Ad privacy settings"). This does not affect what happened before you withdrew it.
-* Usage statistics: my legitimate interest in understanding how the app is used and improving it.
+* Usage statistics: not collected in regions where consent is required (from version 1.0.16). Please update the app if you use an older version.
 * Age signals: my legal obligations, only in the regions described above.
 
 You have the right to ask for access to your data, to have it corrected or deleted, to restrict its use, to receive a copy of it, and to object to uses based on legitimate interests. To use these rights, write to the address below. Because the app has no accounts, I may not be able to tell which data is yours. You can also complain to the data protection authority where you live.
@@ -66,7 +66,7 @@ Uninstalling the app, or clearing its storage in Android settings, removes all o
 
 I may update this Privacy Policy from time to time. I will post any changes on this page.
 
-This policy is effective as of 2026-12-28.
+This policy is effective as of 2026-12-29.
 
 **Contact Us**
 
