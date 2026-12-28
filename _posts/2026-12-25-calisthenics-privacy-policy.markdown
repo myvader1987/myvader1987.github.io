@@ -51,18 +51,32 @@ The app uses these Google services. They may collect information that can identi
 
 **How long data is kept**
 
-* Records on your phone: until you delete the app or clear its storage.
+* Data on your phone: until you delete it, clear the app's storage or uninstall the app.
 * Google Analytics: user and event data for up to 14 months.
 * Crashlytics: 90 days, after which Google starts deleting it.
 * AdMob: as set out in [Google's Privacy Policy](https://policies.google.com/privacy).
+* Emails you send me: for as long as I need them to answer you.
 
-Google may process this data in any country where it or its agents have facilities, including the United States.
+Google may process this data in any country where it or its agents have facilities, including the United States. For transfers out of the EEA, the UK and Switzerland, Google relies on [adequacy decisions, the Data Privacy Framework and standard contractual clauses](https://policies.google.com/privacy/frameworks).
 
 **Your choices**
 
 * Delete everything on your phone: uninstall the app, or clear its storage in Android settings. Files you exported stay where you saved them, and backups can be managed in your Google account settings.
 * Limit ad tracking: reset or delete your Advertising ID in Android settings (Google > Ads).
 * Ask me about, or ask me to delete, data collected through the services above: write to the address below. Because the app has no accounts, I may not be able to tell which data is yours.
+
+**If you are in the EEA, the UK or Switzerland**
+
+Vader87 is the controller of the data described in this policy. The legal bases are:
+
+* Ads: your consent, which you give or refuse in Google's consent message. You can withdraw it at any time in Settings ("Ad privacy settings"). This does not affect what happened before you withdrew it.
+* Usage statistics: not collected in regions where consent is required.
+* Crash reports: my legitimate interest in finding and fixing errors.
+* Age signals: my legal obligations, only in the regions described above.
+
+You have the right to ask for access to your data, to have it corrected or deleted, to restrict its use, to receive a copy of it, and to object to uses based on legitimate interests. To use these rights, write to the address below. Because the app has no accounts, I may not be able to tell which data is yours. You can also complain to the data protection authority where you live.
+
+You do not have to provide any of this data. I do not use it to make automated decisions about you.
 
 **Security**
 
@@ -76,7 +90,7 @@ Baremoves is not directed at children under 13. I do not knowingly collect perso
 
 I may update this Privacy Policy from time to time. I will post any changes on this page.
 
-This policy is effective as of 2026-12-25.
+This policy is effective as of 2026-12-28.
 
 **Contact Us**
 

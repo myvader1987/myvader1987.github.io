@@ -41,6 +41,31 @@ The app shows ads and uses third-party services that may collect information use
 * [Firebase Crashlytics](https://firebase.google.com/support/privacy) — crash reports (device model, OS version, the state of the app when it crashed) so that I can fix bugs. They do not include your entries.
 * Google Play in-app review and in-app updates — Google Play may show a rating prompt or download a new version of the app. These are handled by Google Play.
 
+**How long data is kept**
+
+* Data on your phone: until you delete it, clear the app's storage or uninstall the app.
+* Google Analytics: user and event data for up to 14 months.
+* Crashlytics: 90 days, after which Google starts deleting it.
+* Firebase installation ID (used by Remote Config): until its deletion is requested. Google then removes it within 180 days.
+* AdMob: as set out in [Google's Privacy Policy](https://policies.google.com/privacy).
+* Emails you send me: for as long as I need them to answer you.
+
+Google may process this data in any country where it or its agents have facilities, including the United States. For transfers out of the EEA, the UK and Switzerland, Google relies on [adequacy decisions, the Data Privacy Framework and standard contractual clauses](https://policies.google.com/privacy/frameworks).
+
+**If you are in the EEA, the UK or Switzerland**
+
+Vader87 is the controller of the data described in this policy. The legal bases are:
+
+* Ads: your consent, which you give or refuse in Google's consent message. You can withdraw it at any time in Settings. This does not affect what happened before you withdrew it.
+* Usage statistics: my legitimate interest in understanding how the app is used and improving it.
+* Crash reports: my legitimate interest in finding and fixing errors.
+* Remote settings: my legitimate interest in running the app properly.
+* Age signals: my legal obligations, only in the regions described above.
+
+You have the right to ask for access to your data, to have it corrected or deleted, to restrict its use, to receive a copy of it, and to object to uses based on legitimate interests. To use these rights, write to the address below. Because the app has no accounts, I may not be able to tell which data is yours. You can also complain to the data protection authority where you live.
+
+You do not have to provide any of this data. I do not use it to make automated decisions about you.
+
 **Security**
 
 I value your trust and use commercially acceptable means to protect information. But no method of transmission over the internet, or method of electronic storage, is 100% secure, and I cannot guarantee its absolute security.
@@ -57,7 +82,7 @@ Uninstalling the app, or clearing its storage in Android settings, removes all o
 
 I may update this Privacy Policy from time to time. I will post any changes on this page.
 
-This policy is effective as of 2026-12-19.
+This policy is effective as of 2026-12-28.
 
 **Contact Us**
 
