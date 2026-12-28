@@ -6,65 +6,71 @@ categories: privacy policy
 ---
 **Privacy Policy**
 
-Vader87 built the Funny Sound app as a Free app. This SERVICE is provided by Vader87 at no cost and is intended for use as is.
+Vader87 built Funny Sound as a free, ad-supported soundboard. This SERVICE is provided by Vader87 at no cost and is intended for use as is.
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+This page explains what information Funny Sound uses, where it goes, and the choices you have. Funny Sound has no account system, no sign-up and no server of its own.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+**What stays on your device**
 
-**Information Collection and Use**
+The sounds are part of the app and play from your device. The app does not ask for your name, contacts, location, photos or microphone, and it does not record which sounds you play.
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to Advertising ID (AAID/IDFA) and device information. The information that I request will be retained on your device and is not collected by me in any way.
+**Permissions**
 
-The app does use third-party services that may collect information used to identify you.
+* Internet and network state: for ads, crash reports, fonts and the policy pages you open in Settings.
+* Advertising ID: included by the ads software. Because every ad is requested as child-directed, the Advertising ID is not sent with ad requests.
 
-Link to the privacy policy of third-party service providers used by the app: 
+**Advertising, crash reports and other services**
 
-* [AdMob](https://support.google.com/admob/answer/6128543?hl=ko)
-* [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
-* [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+The app shows a banner ad and occasionally a full-screen ad after you play a sound. It uses these third-party services:
+
+* [AdMob](https://support.google.com/admob/answer/6128543) — ads. Every ad is requested as child-directed: it is not personalized and is limited to content suitable for general audiences (rated G). AdMob may collect limited device information (such as device type, operating system and an approximate location based on the IP address) and how you interact with ads, to deliver ads and prevent fraud.
+* [Firebase Crashlytics](https://firebase.google.com/support/privacy/) — crash reports.
+* [Firebase App Check](https://firebase.google.com/support/privacy/) — checks with Google Play that the app is genuine. It does not tell me who you are.
+* [Google Fonts](https://fonts.google.com/) — the app downloads its font from Google and then keeps it on your device. As with any download, Google's servers receive your IP address.
+
+From version 1.0.1 the app does not collect usage statistics. Earlier versions sent basic usage information, such as app opens, device model and approximate region, to [Google Analytics for Firebase](https://firebase.google.com/policies/analytics). Please update the app if you use an older version.
 
 **Log Data**
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+If the app crashes, I collect data and information (through Firebase Crashlytics) called Log Data. This may include your device model, operating system version, the configuration of the app, the time and date of the crash and other diagnostic statistics.
 
-**Cookies**
+**How long data is kept**
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+* Data on your phone: until you clear the app's storage or uninstall the app.
+* Crashlytics: 90 days, after which Google starts deleting it.
+* App Check: Google does not keep the information used for the check. The resulting token is valid for up to 7 days.
+* Google Analytics (versions before 1.0.1): user and event data for up to 14 months.
+* AdMob and Google Fonts: as set out in [Google's Privacy Policy](https://policies.google.com/privacy).
+* Emails you send me: for as long as I need them to answer you.
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+Google may process this data in any country where it or its agents have facilities, including the United States. For transfers out of the EEA, the UK and Switzerland, Google relies on [adequacy decisions, the Data Privacy Framework and standard contractual clauses](https://policies.google.com/privacy/frameworks).
 
-**Service Providers**
+**If you are in the EEA, the UK or Switzerland**
 
-I may employ third-party companies and individuals due to the following reasons:
+Vader87 is the controller of the data described in this policy. The legal bases are:
 
-* To facilitate our Service; 
-* To provide the Service on our behalf; 
-* To perform Service-related services; 
-* To assist us in analyzing how our Service is used. 
+* Non-personalized ads: my legitimate interest in paying for a free app.
+* Crash reports: my legitimate interest in finding and fixing errors.
+* App Check and fonts: my legitimate interest in running the app properly and safely.
 
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+You have the right to ask for access to your data, to have it corrected or deleted, to restrict its use, to receive a copy of it, and to object to uses based on legitimate interests. To use these rights, write to the address below. Because the app has no accounts, I may not be able to tell which data is yours. You can also complain to the data protection authority where you live.
+
+You do not have to provide any of this data. I do not use it to make automated decisions about you.
+
+**Children's Privacy**
+
+The app is intended for people aged 13 and over. I do not knowingly collect personal information from children under 13. As a precaution, all ads are requested as child-directed. If you are a parent or guardian and believe your child has given me personal information, contact me and I will delete it.
 
 **Security**
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
-
-**Links to Other Sites**
-
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
-
-**Children’s Privacy**
-
-These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In accordance with AdMob settings, this app implements `tagForChildDirectedTreatment` where applicable. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.
+I value your trust and use commercially acceptable means to protect information. But no method of transmission over the internet, or method of electronic storage, is 100% secure, and I cannot guarantee its absolute security.
 
 **Changes to This Privacy Policy**
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
+I may update this Privacy Policy from time to time. I will post any changes on this page.
 
-This policy is effective as of 2026-01-18.
+This policy is effective as of 2026-12-29.
 
 **Contact Us**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at myvader1987@gmail.com.
-
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/).
+If you have any questions or suggestions about this Privacy Policy, contact me at myvader1987@gmail.com.
